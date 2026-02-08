@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Root application component with TanStack Router setup, defining routes for home page and admin panel with ThemeProvider wrapper.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching content, daily challenges, reporting content, initializing backend data, user roles, user profiles, and admin metrics with proper caching and refetch strategies.",
+  "frontend/src/pages/HomePage.tsx": "Main page component managing state for difficulty, category, daily challenge view, and report dialog with content initialization logic.",
+  "frontend/src/components/Header.tsx": "Sticky header with app logo, title, and theme toggle button for light/dark mode switching.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright, attribution to caffeine.ai, and app features.",
+  "frontend/src/components/SafetyDisclaimer.tsx": "Alert banner displaying safety disclaimer about the app being for fun and personal growth only.",
+  "frontend/src/components/MainContent.tsx": "Main content area with Truth/Dare buttons, difficulty/category selectors, content display, and completion statistics.",
+  "frontend/src/components/DifficultySelector.tsx": "Select dropdown for choosing difficulty level (Easy, Medium, Hard) with descriptive labels.",
+  "frontend/src/components/CategorySelector.tsx": "Select dropdown for filtering content by category with an \"All Categories\" option.",
+  "frontend/src/components/ContentCard.tsx": "Card component displaying truth/dare content with badges, completion tracking, optional reflection textarea, and action buttons.",
+  "frontend/src/components/DailyChallenge.tsx": "Dedicated view for displaying the daily challenge with special styling and back navigation.",
+  "frontend/src/components/ReportDialog.tsx": "Modal dialog for reporting inappropriate content with textarea for reason submission.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring purple/blue theme for both light and dark modes with vibrant chart colors.",
+  "frontend/src/pages/AdminPage.tsx": "Admin dashboard page with authentication check, access control, and three metric cards displaying total users, total revenue, and revenue per user with real-time data."
+}
